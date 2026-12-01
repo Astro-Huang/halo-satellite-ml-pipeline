@@ -205,3 +205,22 @@ cython_debug/
 marimo/_static/
 marimo/_lsp/
 __marimo__/
+
+# Paper companion artifacts and local review files
+__pycache__/
+*.py[cod]
+.venv/
+outputs/
+data/raw/
+data/private/
+*.hdf5
+*.h5
+*.npz
+*.pt
+!examples/ml_n10/model.pt
+*.pth
+.ipynb_checkpoints/
+review/
+tools/import_snapshot.py
+.matplotlib/
+*.zip
